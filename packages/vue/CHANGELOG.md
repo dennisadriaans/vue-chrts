@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.2.5](https://github.com/dennisadriaans/vue-chrts/compare/vue-chrts@2.2.4...vue-chrts@2.2.5) (2026-12-05)
+
+### Bug Fixes
+
+* **DottedMap:** fall back to a default colour when `--ui-text` is unset, so it works without Nuxt UI ([#179](https://github.com/dennisadriaans/vue-chrts/pull/179)) ([8cf01ec](https://github.com/dennisadriaans/vue-chrts/commit/8cf01ec1b2649033b5fdf51de2b42a745bc9f098))
+
 ## [2.2.4](https://github.com/dennisadriaans/vue-chrts/compare/vue-chrts@2.2.3...vue-chrts@2.2.4) (2026-11-17)
 
 TypeScript types now resolve under `moduleResolution: "node16"` and `"nodenext"`, not only `"bundler"`.
