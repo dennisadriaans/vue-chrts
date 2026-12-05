@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## [3.4.0](https://github.com/dennisadriaans/vue-chrts/compare/nuxt-charts@3.3.0...nuxt-charts@3.4.0) (2026-12-05)
+
 Charts render on the server, and the package stands on its own in plain Vue.
 
 ### Upgrading
