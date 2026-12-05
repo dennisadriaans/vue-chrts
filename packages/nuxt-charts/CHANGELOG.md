@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.2.5](https://github.com/dennisadriaans/vue-chrts/compare/nuxt-charts-legacy@2.2.4...nuxt-charts-legacy@2.2.5) (2026-12-05)
+
+Published to npm as **`nuxt-charts@2.2.5`** under the `legacy` dist-tag. `latest` stays on v3.
+
+```sh
+npm i nuxt-charts@legacy
+```
+
+### Bug Fixes
+
+* **deps:** `vue-chrts` 2.2.5: `DottedMap` works without Nuxt UI's `--ui-text` variable ([#179](https://github.com/dennisadriaans/vue-chrts/pull/179)) ([8cf01ec](https://github.com/dennisadriaans/vue-chrts/commit/8cf01ec1b2649033b5fdf51de2b42a745bc9f098))
+
 ## [2.2.4](https://github.com/dennisadriaans/vue-chrts/compare/nuxt-charts-legacy@2.2.3...nuxt-charts-legacy@2.2.4) (2026-11-17)
 
 Fix for the legacy v2 module (Unovis), published to npm as **`nuxt-charts@2.2.4`** under the `legacy` dist-tag. `latest` stays on v3.
