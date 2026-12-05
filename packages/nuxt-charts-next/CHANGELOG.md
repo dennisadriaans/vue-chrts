@@ -14,6 +14,7 @@ Charts render on the server, and the package stands on its own in plain Vue.
 - **Server rendering:** every chart ships its SVG (axes, series, legend) in the server HTML and hydrates without a mismatch. `initialWidth` sets the width the server draws at (default 640).
 - **`UChart`-compatible props:** `index` and the array form of `categories` on `AreaChart`, `LineChart`, `BarChart` and `DonutChart`.
 - **Standalone styling:** `MetricChart` is fully styled by `components.css` without Nuxt UI or Tailwind.
+- **`BarChart` line series:** `curveType` and `lineWidth` props, and `categories[key].dashArray` now dashes a `type: "line"` series ([#178](https://github.com/dennisadriaans/vue-chrts/pull/178)). `type: "line"` is no longer a preview.
 
 ## [3.3.0](https://github.com/dennisadriaans/vue-chrts/compare/nuxt-charts@3.2.0...nuxt-charts@3.3.0) (2026-11-17)
 
