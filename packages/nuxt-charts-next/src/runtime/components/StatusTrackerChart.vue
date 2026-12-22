@@ -1,6 +1,6 @@
 <script setup lang="ts" generic="T extends StatusTrackerDatum">
 import { useChartUi } from "../composables/useChartUi";
-import { computed, onMounted, onUnmounted, ref } from "vue";
+import { computed, onMounted, onUnmounted, ref, shallowRef } from "vue";
 import type {
   StatusTrackerChartProps,
   StatusTrackerDatum,
@@ -26,7 +26,7 @@ const props = withDefaults(defineProps<StatusTrackerChartProps<T>>(), {
 });
 const ui = useChartUi("statusTrackerChart", props);
 
-const containerRef = ref<HTMLDivElement | null>(null);
+const containerRef = shallowRef<HTMLDivElement | null>(null);
 const containerWidth = ref(0);
 let resizeObserver: ResizeObserver | undefined;
 

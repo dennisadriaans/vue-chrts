@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## [3.4.1](https://github.com/dennisadriaans/vue-chrts/compare/nuxt-charts@3.4.0...nuxt-charts@3.4.1) (2026-12-22)
+
+Maintenance release: refreshed build tooling, checked against current Nuxt and Vue. Nothing to change when upgrading.
+
+### Bug Fixes
+
+- **StatusTrackerChart:** the container ref is shallow, so the component type-checks against current Vue and `vue-tsc` typings.
+
+### Maintenance
+
+- **Security updates** to the development and build toolchain (Nuxt 4.7, Vite, Vitest, happy-dom 21 and their dependencies). The advisories were in tooling that is not part of the published package; its own dependency ranges are unchanged.
+
 ## [3.4.0](https://github.com/dennisadriaans/vue-chrts/compare/nuxt-charts@3.3.0...nuxt-charts@3.4.0) (2026-12-05)
 
 Charts render on the server, and the package stands on its own in plain Vue.
